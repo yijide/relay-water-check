@@ -1,0 +1,3 @@
+# relay-water-check
+
+正在初始化……
